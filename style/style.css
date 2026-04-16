@@ -1,0 +1,35 @@
+/* Container principal: organiza os cards em grade */
+#all-countries {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); /* Ajusta o tamanho das colunas */
+    gap: 20px;
+    padding: 20px;
+}
+
+/* O card de cada país */
+.country {
+    display: flex;
+    flex-direction: column; /* Coloca imagem em cima e texto embaixo */
+    align-items: center;
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+/* Formatação da imagem (Bandeira) */
+.country img {
+    width: 80px;      /* Define o tamanho pequeno que você queria */
+    height: auto;     /* Mantém a proporção */
+    margin-bottom: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Sombra leve para ficar bonito */
+}
+
+/* Formatação do nome embaixo */
+.country-name {
+    font-size: 14px;
+    font-family: sans-serif;
+    margin: 0;
+    color: #333;
+}
